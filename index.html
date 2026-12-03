@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251e"><title>Cuenta regresiva · Vacaciones 2027</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1713;--panel:#142820;--muted:#a9beb3;--accent:#a7f3c5;--line:#29483a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at top,#244b39 0,#10251e 45%,#09130f 100%);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#f4fff8}
+main{width:min(720px,100%);text-align:center;background:linear-gradient(160deg,rgba(27,55,42,.96),rgba(13,30,23,.98));border:1px solid var(--line);border-radius:28px;padding:clamp(24px,6vw,54px);box-shadow:0 24px 80px #0008}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:.76rem;color:var(--accent);font-weight:750}.emoji{font-size:clamp(2.4rem,8vw,4rem);margin:18px 0 6px}h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.05;margin:0 0 12px}.date{color:var(--muted);font-size:1rem;margin-bottom:30px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.unit{background:#09171080;border:1px solid var(--line);border-radius:18px;padding:20px 8px}.num{font-variant-numeric:tabular-nums;font-size:clamp(2rem,8vw,4rem);font-weight:800;line-height:1.1;color:var(--accent)}.label{margin-top:8px;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}.message{margin:28px 0 0;color:#d6e9dd;font-size:1rem}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}button{border:0;border-radius:999px;padding:13px 19px;font-weight:750;font-size:.95rem;cursor:pointer;background:var(--accent);color:#10251e}button.secondary{background:transparent;border:1px solid #668575;color:#eafff1}.subtitle{margin:-2px 0 22px;color:#d6e9dd;font-size:clamp(1rem,3.8vw,1.3rem);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.gallery-title{margin:34px 0 14px;font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.photo{margin:0;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:#091710}
+.photo img{display:block;width:100%;height:150px;object-fit:cover}
+.photo figcaption{padding:9px 8px;color:#c9ddd0;font-size:.75rem}
+.credits{margin-top:12px;color:#8fa99a;font-size:.68rem;line-height:1.5}.credits a{color:#b8d9c5}
+.foot{margin-top:26px;color:#8fa99a;font-size:.75rem}
+@media(max-width:540px){.grid{grid-template-columns:repeat(2,1fr)}.unit{padding:16px 8px}.gallery{grid-template-columns:1fr}.photo img{height:190px}}
+</style></head>
+<body><main>
+<div class="kicker">Cuenta regresiva oficial</div><div class="emoji">🏖️</div><h1>VACACIONES 2027</h1><div class="subtitle">VIEJOS ENGOMADOS · CLAVERO 2027</div><div class="date">Salida: martes 26 de enero de 2027 · Argentina</div>
+<div class="grid" aria-live="polite">
+<div class="unit"><div class="num" id="days">--</div><div class="label">Días</div></div>
+<div class="unit"><div class="num" id="hours">--</div><div class="label">Horas</div></div>
+<div class="unit"><div class="num" id="minutes">--</div><div class="label">Minutos</div></div>
+<div class="unit"><div class="num" id="seconds">--</div><div class="label">Segundos</div></div>
+</div><p class="message" id="status">Cada segundo falta un poco menos…</p>
+<div class="actions"><button id="share">Compartir</button><button class="secondary" id="copy">Copiar mensaje para WhatsApp</button></div>
+<h2 class="gallery-title">Nos espera Mina Clavero</h2>
+<section class="gallery" aria-label="Fotos de Mina Clavero">
+<figure class="photo"><a href="https://commons.wikimedia.org/wiki/File:Mina_Clavero_Balneario.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mina_Clavero_Balneario.jpg?width=1000" alt="Balneario sobre el río Mina Clavero" loading="lazy"></a><figcaption>Río y balneario de Mina Clavero</figcaption></figure>
+<figure class="photo"><a href="https://commons.wikimedia.org/wiki/File:Nido-de-Aguila_Mina_Clavero.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nido-de-Aguila_Mina_Clavero.jpg?width=1000" alt="Playa del balneario Nido de Águila" loading="lazy"></a><figcaption>Nido de Águila</figcaption></figure>
+<figure class="photo"><a href="https://commons.wikimedia.org/wiki/File:Los_Elefantes_balneario_(natural_spa).jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Los_Elefantes_balneario_(natural_spa).jpg?width=1000" alt="Balneario Los Elefantes" loading="lazy"></a><figcaption>Balneario Los Elefantes</figcaption></figure>
+</section>
+<div class="credits">Fotos: Roberto Fiadone y Luca Ezequiel Rodríguez · Wikimedia Commons · Licencias CC BY-SA 3.0 / CC BY-SA 4.0. Seleccioná una foto para ver su fuente y licencia.</div>
+<div class="foot">El contador se actualiza automáticamente en este dispositivo.</div>
+</main>
+<script>
+const target = new Date('2027-01-26T00:00:00-03:00').getTime();
+const $ = id => document.getElementById(id);
+function update(){let diff=target-Date.now();if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>$(id).textContent='00');$('status').textContent='¡Llegó el día de las vacaciones! 🏖️';return;}
+const d=Math.floor(diff/86400000);diff%=86400000;const h=Math.floor(diff/3600000);diff%=3600000;const m=Math.floor(diff/60000);const s=Math.floor((diff%60000)/1000);
+$('days').textContent=String(d).padStart(2,'0');$('hours').textContent=String(h).padStart(2,'0');$('minutes').textContent=String(m).padStart(2,'0');$('seconds').textContent=String(s).padStart(2,'0');}
+function msg(){return `🏖️ VACACIONES 2027\nFaltan ${$('days').textContent} días, ${$('hours').textContent} horas, ${$('minutes').textContent} minutos y ${$('seconds').textContent} segundos.\n¡El 26/01/2027 arrancamos!`}
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg());$('copy').textContent='¡Mensaje copiado!';setTimeout(()=>$('copy').textContent='Copiar mensaje para WhatsApp',1800)}catch(e){window.prompt('Copiá este mensaje:',msg())}});
+$('share').addEventListener('click',async()=>{const data={title:'Vacaciones 2027',text:msg(),url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(location.href);$('share').textContent='Enlace copiado';setTimeout(()=>$('share').textContent='Compartir',1800)}catch(e){window.prompt('Copiá el enlace:',location.href)}}});
+update();setInterval(update,1000);
+</script></body></html>
